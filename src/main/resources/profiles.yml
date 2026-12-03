@@ -1,0 +1,78 @@
+profiles:
+  carbon-pvp:
+    horizontal: 0.350
+    vertical: 0.350
+    sprint-horizontal: 0.365
+    sprint-vertical: 0.350
+    wtap-horizontal: 0.385
+    wtap-vertical: 0.355
+    zest-horizontal: 0.405
+    zest-vertical: 0.360
+    zest-attacker-damping: 0.600
+    air-horizontal: 0.340
+    air-vertical: 0.330
+
+  minemen:
+    horizontal: 0.350
+    vertical: 0.362
+    sprint-horizontal: 0.390
+    sprint-vertical: 0.362
+    wtap-horizontal: 0.415
+    wtap-vertical: 0.368
+    zest-horizontal: 0.440
+    zest-vertical: 0.375
+    zest-attacker-damping: 0.600
+    air-horizontal: 0.350
+    air-vertical: 0.335
+
+  bedwars:
+    horizontal: 0.330
+    vertical: 0.340
+    sprint-horizontal: 0.365
+    sprint-vertical: 0.345
+    wtap-horizontal: 0.390
+    wtap-vertical: 0.350
+    zest-horizontal: 0.410
+    zest-vertical: 0.355
+    zest-attacker-damping: 0.650
+    air-horizontal: 0.325
+    air-vertical: 0.320
+
+  buildffa:
+    horizontal: 0.340
+    vertical: 0.350
+    sprint-horizontal: 0.375
+    sprint-vertical: 0.355
+    wtap-horizontal: 0.400
+    wtap-vertical: 0.360
+    zest-horizontal: 0.420
+    zest-vertical: 0.365
+    zest-attacker-damping: 0.625
+    air-horizontal: 0.330
+    air-vertical: 0.325
+
+  sumo:
+    horizontal: 0.410
+    vertical: 0.335
+    sprint-horizontal: 0.455
+    sprint-vertical: 0.340
+    wtap-horizontal: 0.485
+    wtap-vertical: 0.345
+    zest-horizontal: 0.515
+    zest-vertical: 0.350
+    zest-attacker-damping: 0.575
+    air-horizontal: 0.400
+    air-vertical: 0.315
+
+  combo:
+    horizontal: 0.315
+    vertical: 0.325
+    sprint-horizontal: 0.340
+    sprint-vertical: 0.330
+    wtap-horizontal: 0.355
+    wtap-vertical: 0.335
+    zest-horizontal: 0.370
+    zest-vertical: 0.340
+    zest-attacker-damping: 0.700
+    air-horizontal: 0.310
+    air-vertical: 0.305

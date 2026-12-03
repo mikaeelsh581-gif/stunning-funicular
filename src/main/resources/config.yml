@@ -1,0 +1,32 @@
+active-profile: carbon-pvp
+
+engine:
+  cancel-native-velocity: true
+  hit-delay-ticks: 10
+  friction: 2.0
+  vertical-cap: 0.40
+  extra-horizontal: 0.425
+  extra-vertical: 0.085
+  attacker-slowdown: 0.60
+  height-limit-y: 1.4
+  height-vertical-multiplier: 1.08
+
+detection:
+  sprint-reset-window-ms: 300
+  zest-tap-window-ms: 180
+
+projectile:
+  horizontal: 0.35
+  vertical: 0.35
+  punch-per-level: 0.425
+
+enchantments:
+  knockback-per-level: 0.425
+
+gui:
+  title: "&8KnockbackSandbox &7» Live Editor"
+  step-main: 0.02
+  step-shift: 0.005
+  step-tick: 1
+  step-ms-main: 10
+  step-ms-shift: 5

@@ -1,0 +1,26 @@
+name: KnockbackSandbox
+version: 1.0.0
+main: ir.minestorm.knockback.KnockbackSandbox
+api-version: 1.8
+author: MineStorm
+description: Competitive PvP knockback engine with Zest-Tap, Netty packet inspection and live GUI editor.
+load: POSTWORLD
+
+commands:
+  kb:
+    description: Open the live KB editor GUI.
+    usage: /kb [gui|profile <name>|reload]
+    aliases: [kbsandbox, knockback]
+    permission: kbsandbox.admin
+  kbtest:
+    description: Spawn a hittable sparring dummy.
+    usage: /kbtest <static|strafe|clear>
+    permission: kbsandbox.test
+
+permissions:
+  kbsandbox.admin:
+    description: Admin access.
+    default: op
+  kbsandbox.test:
+    description: Spawn sparring dummies.
+    default: op
